@@ -1,22 +1,14 @@
-# Bryce Roberts
+<a href="https://bryceroberts13.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="art/out/banner-light.svg"><img src="art/out/banner-dark.svg" width="100%" alt="Bryce Roberts. MIT student building things from wood, leather and code. A block of wood drawn in text characters is carved into a whale, a ball in a cage and a network."></picture></a>
 
-I study AI and math at MIT, and I build things from wood, leather and code. Most of it is on [my website](https://bryceroberts13.github.io).
+I study AI and math. I mostly write TypeScript and Python, and I'm learning C++. Away from the desk I swim, hike, boulder and surf.
 
-I mostly write TypeScript and Python, and I'm learning C++.
-
-### Code
-
-- [gcal-event-templates](https://github.com/BryceRoberts13/gcal-event-templates): a Chrome extension that adds searchable event templates to Google Calendar's title field.
-- [youtube-playlist-folders](https://github.com/BryceRoberts13/youtube-playlist-folders): a Chrome extension that sorts YouTube playlists into folders, with fuzzy search.
-- [site-time-limits](https://github.com/BryceRoberts13/site-time-limits): a Chrome extension that sets a daily limit on a site and sends you somewhere else when it runs out.
-- [14.18-lobbying-network](https://github.com/BryceRoberts13/14.18-lobbying-network): a paper and Python code on which members of a council a lobbyist should target when they all influence each other.
-- [non_crossing_matching](https://github.com/BryceRoberts13/non_crossing_matching): a command-line tool that generates and draws non-crossing perfect matchings.
-
-### Not code
-
-- [Carving films](https://bryceroberts13.github.io/projects/carving-stop-motion): three stop-motion films, each carved from a single block of wood.
-- [Leather AirPods case](https://bryceroberts13.github.io/projects/leather-airpods-case): made twice, because the first one relied on fit alone to stay shut.
-
-Away from the desk I swim, hike, boulder and surf.
+<p align="center">
+  <a href="https://github.com/BryceRoberts13/gcal-event-templates"><picture><source media="(prefers-color-scheme: light)" srcset="art/out/calendar-light.svg"><img src="art/out/calendar-dark.svg" width="274" alt="Calendar templates: search and fill event templates inside Google Calendar"></picture></a>
+  <a href="https://github.com/BryceRoberts13/youtube-playlist-folders"><picture><source media="(prefers-color-scheme: light)" srcset="art/out/folder-light.svg"><img src="art/out/folder-dark.svg" width="274" alt="Playlist folders: sort YouTube playlists into folders, with fuzzy search"></picture></a>
+  <a href="https://github.com/BryceRoberts13/site-time-limits"><picture><source media="(prefers-color-scheme: light)" srcset="art/out/hourglass-light.svg"><img src="art/out/hourglass-dark.svg" width="274" alt="Site time limits: daily limits on sites, then a redirect when time is up"></picture></a>
+  <a href="https://github.com/BryceRoberts13/14.18-lobbying-network"><picture><source media="(prefers-color-scheme: light)" srcset="art/out/lobbying-light.svg"><img src="art/out/lobbying-dark.svg" width="274" alt="Lobbying a network: a paper and code on who a lobbyist should talk to first"></picture></a>
+  <a href="https://github.com/BryceRoberts13/non_crossing_matching"><picture><source media="(prefers-color-scheme: light)" srcset="art/out/matching-light.svg"><img src="art/out/matching-dark.svg" width="274" alt="Non-crossing matchings: generate and draw every way to pair points without crossing"></picture></a>
+  <a href="https://bryceroberts13.github.io/projects/carving-stop-motion"><picture><source media="(prefers-color-scheme: light)" srcset="art/out/whale-light.svg"><img src="art/out/whale-dark.svg" width="274" alt="Carving films: stop-motion, each film carved from one block of wood"></picture></a>
+</p>
 
 [Website](https://bryceroberts13.github.io) · [LinkedIn](https://linkedin.com/in/bryce-roberts13) · [Email](mailto:llachlanroberts@gmail.com)
